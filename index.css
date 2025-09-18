@@ -1,0 +1,337 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.main {
+    background: linear-gradient(#27c0EF, #00A8DB);
+    height: 600px; 
+    margin: 100px; 
+
+    .sub_container {
+        .navbar {
+            display: flex;
+            align-items: center;
+            /* border: 5px solid black; */
+            gap: 20px;
+            color: white;
+
+            li {
+                list-style: none;
+                gap: 10px;
+                text-transform: capitalize;
+                position: relative;
+                left: 600px;
+                font-size: 14px;
+                color: white;
+
+            }
+
+            button {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 10px;
+                width: 70px;
+                height: 25px;
+                position: relative;
+                left: 600px;
+                background: linear-gradient(#005490, #328BCB);
+                border: none;
+                outline: none;
+                border-radius: 5px;
+                color: white;
+            }
+
+            .heading {
+                position: relative;
+                left: 150px;
+            }
+        }
+
+        .text {
+            font-size: 50px;
+            position: relative;
+            top: 100px;
+            left: 100px;
+            list-style: none;
+
+            li {
+                color: white;
+            }
+
+            svg {
+                font-size: 200px;
+                position: relative;
+                bottom: 50px;
+                right: 10px;
+            }
+
+            ul {
+                font-size: 16px;
+                position: relative;
+                bottom: 70px;
+                left: 1px;
+                color: white;
+            }
+
+            button {
+                font-size: 16px;
+                height: 50px;
+                width: 140px;
+                background-color: white;
+                color: #008ADB;
+                position: relative;
+                bottom: 70px;
+                border-radius: 10px;
+                border: none;
+                outline: none;
+            }
+            .arrow{
+                svg{
+                    position: relative;
+                    left: 0px;
+                    bottom:145px;
+                }
+            }
+
+            h6 {
+                font-size: 16px;
+                position: relative;
+                left: 200px;
+                bottom: 100px;
+                color: white;
+            }
+
+            .images {
+                svg {
+                    position: absolute;
+                    left: 400px;
+                    bottom: 60px;
+                }
+            }
+
+            .white {
+                svg {
+                    position: absolute;
+                    left: 599px;
+                    top: 10px;
+
+                }
+            }
+
+            .white_sub {
+                svg {
+                    position: absolute;
+                    left: 650px;
+                    top: 50px;
+                }
+            }
+
+            .ico {
+                svg {
+                    position: absolute;
+                    left: 700px;
+                    top: 100px;
+                }
+            }
+
+            .line {
+                svg {
+                    position: absolute;
+                    left: 750px;
+                    top: 110px;
+                }
+            }
+
+            .lines {
+                position: absolute;
+                left: 350px;
+                top: 190px;
+            }
+
+            .icon {
+                svg {
+                    position: absolute;
+                    left: 860px;
+                    top: 100px;
+                }
+            }
+
+            .less {
+                svg {
+                    position: absolute;
+                    left: 910px;
+                    top: 110px;
+                }
+            }
+
+            .less2 {
+                svg {
+                    position: absolute;
+                    left: 910px;
+                    top: 125px;
+                }
+            }
+
+            .icon3 {
+                svg {
+                    position: absolute;
+                    left: 1010px;
+                    top: 100px;
+                }
+            }
+
+            .graph {
+                img {
+                    width: 490px;
+                    height: 150px;
+                    position: relative;
+                    left: 650px;
+                    bottom: 300px;
+                }
+            }
+
+            .sub_graph {
+                svg {
+                    position: absolute;
+                    right: 700px;
+                    top: 100px;
+                }
+            }
+
+            .sub_img {
+                img {
+                    width: 390px;
+                    height: 150px;
+                    position: absolute;
+                    right: 10px;
+                    top: 400px;
+                }
+            }
+
+            .topone {
+                svg {
+                    position: relative;
+                    left: 932px;
+                    bottom: 750px;
+                }
+            }
+        }
+    }
+
+    .symbols {
+        svg {
+            position: relative;
+            left: 50px;
+            bottom: 70px
+        }
+    }
+
+    .laptop {
+        svg {
+            position: relative;
+            left: 170px;
+            bottom: 0px;
+            width: 950px;
+        }
+    }
+
+    .moretext {
+        svg {
+            position: relative;
+            left: 370px;
+            bottom: 0px;
+            width: 400px;
+        }
+    }
+
+    .cards {
+        svg {
+            position: relative;
+            left: 100px;
+            bottom: 0px;
+            width: 950px;
+        }
+    }
+
+    .color {
+        svg {
+            position: relative;
+            left: 160px;
+            bottom: 250px;
+            width: 950px;
+        }
+
+        li {
+            font-size: 36px;
+            color: #034D82;
+            position: relative;
+            bottom: 700px;
+            left: 200px;
+            list-style: none;
+        }
+
+        h6 {
+            font-size: 16px;
+            position: relative;
+            bottom: 680px;
+            left: 200px;
+            color: #90A3B4;
+        }
+
+        .star {
+            svg {
+                position: absolute;
+                top: 2140px;
+                left: 480px;
+            }
+        }
+
+        .dott {
+            svg {
+                position: absolute;
+                top: 2300px;
+                left: 680px;
+            }
+        }
+
+        h1 {
+            font-size: 50px;
+            color: #034D82;
+            position: absolute;
+            top: 2320px;
+            left: 750px;
+        }
+
+
+    }
+
+    .slash {
+        svg {
+            position: absolute;
+            top: 2100px;
+            left: 690px;
+        }
+    }
+    .baner{
+        svg{
+            position: relative;
+            left: 300px;
+            bottom: 500px;
+            width: 750px;
+        }
+    }
+    .last_baner{
+        svg{
+            position: relative;
+            right: 200px;
+            bottom: 500px;
+            width: 1650px;
+            height: 600px;
+
+            
+
+        }
+    }
+}
